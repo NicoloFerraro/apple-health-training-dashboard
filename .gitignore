@@ -1,0 +1,12 @@
+# Personal health data must never be committed
+*.zip
+*.xml
+*.json
+*.csv
+*.gpx
+*.pdf
+sample/
+out/
+data/
+__pycache__/
+.DS_Store
